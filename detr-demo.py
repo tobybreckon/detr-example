@@ -50,7 +50,7 @@ parser.add_argument(
     "--set_resolution",
     type=int,
     nargs=2,
-    help='override default camera resolution as H W')
+    help='override default camera resolution as W H')
 parser.add_argument(
     "-fs",
     "--fullscreen",
@@ -257,9 +257,9 @@ if (((args.video_file) and (cap.open(str(args.video_file))))
 
         label = ('Inference time: %.2f ms' % stop_t) + \
             (' (Framerate: %.2f fps' % (1000 / stop_t)) + ')'
-        cv2.putText(frame, label, (0, 30),
-                    cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 255),
-                    max(1, int(font_scale * 1.5)), cv2.LINE_AA)
+        cv2.putText(frame, label, (0, 15),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 1,
+                    cv2.LINE_AA)
 
         # display image
 
