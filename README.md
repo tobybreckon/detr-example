@@ -19,7 +19,7 @@ file of a format OpenCV supports on your system (otherwise edit the script to pr
 
 ![Python - PEP8](https://github.com/tobybreckon/detr-example/workflows/Python%20-%20PEP8/badge.svg)
 
-Tested with [OpenCV](http://www.opencv.org) 4.x, Python 3.x and Transformers 4.49.
+Tested with [OpenCV](http://www.opencv.org) 4.x / 5.x, Python 3.x and Transformers 4.49.
 
 Performance: ~10 fps on ``NVIDIA GeForce RTX 3080 Laptop GPU 15993Mb, sm_86, Driver/Runtime ver.12.80/12.40``
 

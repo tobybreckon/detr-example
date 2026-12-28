@@ -50,7 +50,7 @@ parser.add_argument(
     "--set_resolution",
     type=int,
     nargs=2,
-    help='override default camera resolution as H W')
+    help='override default camera resolution as W H')
 parser.add_argument(
     "-fs",
     "--fullscreen",
@@ -165,6 +165,10 @@ if (((args.video_file) and (cap.open(str(args.video_file))))
     torch.cuda.empty_cache()
     model.to(device)
     print("INFO: DEVICE in use : ", device)
+
+    # set default text size (for use when no objects are detected)
+
+    font_scale = 1
 
     while (keep_processing):
 
